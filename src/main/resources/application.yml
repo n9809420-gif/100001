@@ -1,0 +1,23 @@
+server:
+  port: 8080
+
+spring:
+  datasource:
+    url: jdbc:sqlite:./example_db.sqlite
+    driver-class-name: org.sqlite.JDBC
+    username: admin
+    password: password
+  
+  jpa:
+    database-platform: org.hibernate.community.dialect.SQLiteDialect
+    hibernate:
+      ddl-auto: update
+    show-sql: true
+  
+  servlet:
+    multipart:
+      enabled: true
+
+  web:
+    resources:
+      static-locations: file:../frontend/
